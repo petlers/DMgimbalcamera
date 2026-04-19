@@ -1,0 +1,14 @@
+[0.159s] Invoking command in '/home/phj/Desktop/gimbal_ws/build/mobilenet_detector': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/phj/Desktop/gimbal_ws/build/mobilenet_detector -- -j12 -l12
+[0.186s] [100%] Built target mobilenet_detector_node
+[0.190s] Invoked command in '/home/phj/Desktop/gimbal_ws/build/mobilenet_detector' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/phj/Desktop/gimbal_ws/build/mobilenet_detector -- -j12 -l12
+[0.196s] Invoking command in '/home/phj/Desktop/gimbal_ws/build/mobilenet_detector': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/phj/Desktop/gimbal_ws/build/mobilenet_detector
+[0.198s] -- Install configuration: ""
+[0.199s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/lib/mobilenet_detector/mobilenet_detector_node
+[0.199s] -- Installing: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector//launch
+[0.199s] [31mCMake Error at cmake_install.cmake:70 (file):
+[0.199s]   file INSTALL cannot find
+[0.199s]   "/home/phj/Desktop/gimbal_ws/src/mobilenet_detector/config": No such file
+[0.199s]   or directory.
+[0.199s] 
+[0.199s] [0m
+[0.200s] Invoked command in '/home/phj/Desktop/gimbal_ws/build/mobilenet_detector' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/phj/Desktop/gimbal_ws/build/mobilenet_detector

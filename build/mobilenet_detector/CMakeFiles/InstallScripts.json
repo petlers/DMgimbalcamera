@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/phj/Desktop/gimbal_ws/build/mobilenet_detector/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

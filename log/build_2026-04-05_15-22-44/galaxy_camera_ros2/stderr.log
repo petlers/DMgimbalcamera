@@ -1,0 +1,5 @@
+/usr/bin/ld: 找不到 -lgxiapi: 没有那个文件或目录
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/galaxy_camera_component.dir/build.make:192：libgalaxy_camera_component.so] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:156：CMakeFiles/galaxy_camera_component.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

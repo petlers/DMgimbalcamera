@@ -1,0 +1,78 @@
+[0.202s] Invoking command in '/home/phj/Desktop/gimbal_ws/build/mobilenet_detector': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/phj/Desktop/gimbal_ws/build/mobilenet_detector -- -j12 -l12
+[0.233s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.505s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[0.566s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.571s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.585s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.604s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.623s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.662s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.664s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.768s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.841s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.893s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[0.910s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.967s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.968s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/phj/Desktop/gimbal_ws/src/mobilenet_detector/include>
+[0.968s] -- Configured cppcheck exclude dirs and/or files: 
+[0.968s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.969s] -- Added test 'lint_cmake' to check CMake code style
+[0.969s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.972s] -- Added test 'uncrustify' to check C / C++ code style
+[0.972s] -- Configured uncrustify additional arguments: 
+[0.972s] -- Added test 'xmllint' to check XML markup files
+[0.973s] -- Configuring done (0.8s)
+[0.989s] -- Generating done (0.0s)
+[1.016s] -- Build files have been written to: /home/phj/Desktop/gimbal_ws/build/mobilenet_detector
+[1.039s] [ 25%] [32mBuilding CXX object CMakeFiles/cable_line_detector.dir/src/cable_line_detector.cpp.o[0m
+[1.057s] [ 75%] Built target mobilenet_detector_node
+[2.863s] [100%] [1m[32mLinking CXX executable cable_line_detector[0m
+[3.181s] [100%] Built target cable_line_detector
+[3.185s] Invoked command in '/home/phj/Desktop/gimbal_ws/build/mobilenet_detector' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/phj/Desktop/gimbal_ws/build/mobilenet_detector -- -j12 -l12
+[3.187s] Invoking command in '/home/phj/Desktop/gimbal_ws/build/mobilenet_detector': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/phj/Desktop/gimbal_ws/build/mobilenet_detector
+[3.190s] -- Install configuration: ""
+[3.190s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/lib/mobilenet_detector/mobilenet_detector_node
+[3.190s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector//launch
+[3.190s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector//launch/.gitkeep
+[3.190s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector//models
+[3.190s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector//models/log
+[3.190s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector//models/log/build_2026-04-05_20-22-05
+[3.190s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector//models/log/build_2026-04-05_20-22-05/logger_all.log
+[3.190s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector//models/log/build_2026-04-05_20-22-05/events.log
+[3.190s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector//models/log/latest
+[3.190s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector//models/log/COLCON_IGNORE
+[3.190s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector//models/log/latest_build
+[3.190s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector//models/install
+[3.190s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector//models/install/local_setup.bash
+[3.190s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector//models/install/_local_setup_util_sh.py
+[3.190s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector//models/install/local_setup.zsh
+[3.190s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector//models/install/COLCON_IGNORE
+[3.191s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector//models/install/setup.ps1
+[3.191s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector//models/install/local_setup.sh
+[3.191s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector//models/install/local_setup.ps1
+[3.191s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector//models/install/setup.zsh
+[3.191s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector//models/install/_local_setup_util_ps1.py
+[3.191s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector//models/install/setup.bash
+[3.191s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector//models/install/setup.sh
+[3.191s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector//models/install/.colcon_install_layout
+[3.191s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector//models/build
+[3.191s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector//models/build/.built_by
+[3.191s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector//models/build/COLCON_IGNORE
+[3.191s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector//models/cable_mobile_opencv.onnx
+[3.191s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/ament_index/resource_index/package_run_dependencies/mobilenet_detector
+[3.191s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/ament_index/resource_index/parent_prefix_path/mobilenet_detector
+[3.191s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector/environment/ament_prefix_path.sh
+[3.191s] -- Installing: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector/environment/ament_prefix_path.dsv
+[3.191s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector/environment/path.sh
+[3.191s] -- Installing: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector/environment/path.dsv
+[3.191s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector/local_setup.bash
+[3.191s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector/local_setup.sh
+[3.191s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector/local_setup.zsh
+[3.191s] -- Installing: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector/local_setup.dsv
+[3.191s] -- Installing: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector/package.dsv
+[3.191s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/ament_index/resource_index/packages/mobilenet_detector
+[3.191s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector/cmake/mobilenet_detectorConfig.cmake
+[3.191s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector/cmake/mobilenet_detectorConfig-version.cmake
+[3.191s] -- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector/package.xml
+[3.191s] -- Installing: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/lib/mobilenet_detector/cable_line_detector
+[3.192s] Invoked command in '/home/phj/Desktop/gimbal_ws/build/mobilenet_detector' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/phj/Desktop/gimbal_ws/build/mobilenet_detector

@@ -1,0 +1,13 @@
+/home/phj/Desktop/gimbal_ws/build/mobilenet_detector/CMakeFiles/uninstall.dir
+/home/phj/Desktop/gimbal_ws/build/mobilenet_detector/CMakeFiles/mobilenet_detector_uninstall.dir
+/home/phj/Desktop/gimbal_ws/build/mobilenet_detector/CMakeFiles/mobilenet_detector_node.dir
+/home/phj/Desktop/gimbal_ws/build/mobilenet_detector/CMakeFiles/cable_line_detector.dir
+/home/phj/Desktop/gimbal_ws/build/mobilenet_detector/CMakeFiles/cable_curve_detector.dir
+/home/phj/Desktop/gimbal_ws/build/mobilenet_detector/CMakeFiles/cable_region_detector.dir
+/home/phj/Desktop/gimbal_ws/build/mobilenet_detector/CMakeFiles/test.dir
+/home/phj/Desktop/gimbal_ws/build/mobilenet_detector/CMakeFiles/edit_cache.dir
+/home/phj/Desktop/gimbal_ws/build/mobilenet_detector/CMakeFiles/rebuild_cache.dir
+/home/phj/Desktop/gimbal_ws/build/mobilenet_detector/CMakeFiles/list_install_components.dir
+/home/phj/Desktop/gimbal_ws/build/mobilenet_detector/CMakeFiles/install.dir
+/home/phj/Desktop/gimbal_ws/build/mobilenet_detector/CMakeFiles/install/local.dir
+/home/phj/Desktop/gimbal_ws/build/mobilenet_detector/CMakeFiles/install/strip.dir

@@ -1,0 +1,26 @@
+[01m[K/home/phj/Desktop/gimbal_ws/src/mobilenet_detector/src/cable_region_detector.cpp:263:22:[m[K [01;35m[Kwarning: [m[Kmissing terminating " character
+  263 |         std::cout << [01;35m[K"[m[K
+      |                      [01;35m[K^[m[K
+[01m[K/home/phj/Desktop/gimbal_ws/src/mobilenet_detector/src/cable_region_detector.cpp:263:22:[m[K [01;31m[Kerror: [m[Kmissing terminating " character
+[01m[K/home/phj/Desktop/gimbal_ws/src/mobilenet_detector/src/cable_region_detector.cpp:264:1:[m[K [01;31m[Kerror: [m[Kextended character ✓ is not valid in an identifier
+  264 | [01;31m[K✓[m[K 检测到 " << detections.size() << " 个目标" << std::endl;
+      | [01;31m[K^[m[K
+[01m[K/home/phj/Desktop/gimbal_ws/src/mobilenet_detector/src/cable_region_detector.cpp:264:44:[m[K [01;35m[Kwarning: [m[Kmissing terminating " character
+  264 | ✓ 检测到 " << detections.size() << " 个目标[01;35m[K"[m[K << std::endl;
+      |                                            [01;35m[K^[m[K
+[01m[K/home/phj/Desktop/gimbal_ws/src/mobilenet_detector/src/cable_region_detector.cpp:264:44:[m[K [01;31m[Kerror: [m[Kmissing terminating " character
+  264 | ✓ 检测到 " << detections.size() << " 个目标[01;31m[K" << std::endl;[m[K
+      |                                            [01;31m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/phj/Desktop/gimbal_ws/src/mobilenet_detector/src/cable_region_detector.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/phj/Desktop/gimbal_ws/src/mobilenet_detector/src/cable_region_detector.cpp:264:1:[m[K [01;31m[Kerror: [m[K‘[01m[K✓[m[K’ was not declared in this scope
+  264 | [01;31m[K✓[m[K 检测到 " << detections.size() << " 个目标" << std::endl;
+      | [01;31m[K^[m[K
+[01m[K/home/phj/Desktop/gimbal_ws/src/mobilenet_detector/src/cable_region_detector.cpp:270:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kresult[m[K’ was not declared in this scope
+  270 |             cv::rectangle([01;31m[Kresult[m[K, d.bbox, color, 2);
+      |                           [01;31m[K^~~~~~[m[K
+[01m[K/home/phj/Desktop/gimbal_ws/src/mobilenet_detector/src/cable_region_detector.cpp:283:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kresult[m[K’ was not declared in this scope
+  283 |         cv::hconcat(image, [01;31m[Kresult[m[K, combined);
+      |                            [01;31m[K^~~~~~[m[K
+gmake[2]: *** [CMakeFiles/cable_region_detector.dir/build.make:79：CMakeFiles/cable_region_detector.dir/src/cable_region_detector.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:258：CMakeFiles/cable_region_detector.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

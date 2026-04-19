@@ -1,0 +1,6 @@
+[31mCMake Error at cmake_install.cmake:70 (file):
+  file INSTALL cannot find
+  "/home/phj/Desktop/gimbal_ws/src/mobilenet_detector/config": No such file
+  or directory.
+
+[0m

@@ -1,0 +1,25 @@
+[0.378s] Invoking command in '/home/phj/Desktop/gimbal_ws/src/dm_motor_driver': PYTHONPATH=/home/phj/Desktop/gimbal_ws/build/dm_motor_driver/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/phj/Desktop/gimbal_ws/install/dm_motor_driver/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/dm_motor_driver build --build-base /home/phj/Desktop/gimbal_ws/build/dm_motor_driver/build install --record /home/phj/Desktop/gimbal_ws/build/dm_motor_driver/install.log --single-version-externally-managed install_data
+[0.534s] running egg_info
+[0.535s] writing ../../build/dm_motor_driver/dm_motor_driver.egg-info/PKG-INFO
+[0.536s] writing dependency_links to ../../build/dm_motor_driver/dm_motor_driver.egg-info/dependency_links.txt
+[0.536s] writing entry points to ../../build/dm_motor_driver/dm_motor_driver.egg-info/entry_points.txt
+[0.536s] writing requirements to ../../build/dm_motor_driver/dm_motor_driver.egg-info/requires.txt
+[0.536s] writing top-level names to ../../build/dm_motor_driver/dm_motor_driver.egg-info/top_level.txt
+[0.538s] reading manifest file '../../build/dm_motor_driver/dm_motor_driver.egg-info/SOURCES.txt'
+[0.540s] writing manifest file '../../build/dm_motor_driver/dm_motor_driver.egg-info/SOURCES.txt'
+[0.540s] running build
+[0.541s] running build_py
+[0.541s] running install
+[0.541s] running install_lib
+[0.542s] running install_data
+[0.543s] copying resource/dm_motor_driver -> /home/phj/Desktop/gimbal_ws/install/dm_motor_driver/share/ament_index/resource_index/packages
+[0.543s] copying package.xml -> /home/phj/Desktop/gimbal_ws/install/dm_motor_driver/share/dm_motor_driver
+[0.543s] creating /home/phj/Desktop/gimbal_ws/install/dm_motor_driver/share/dm_motor_driver/launch
+[0.543s] copying launch/dm_motor_launch .py -> /home/phj/Desktop/gimbal_ws/install/dm_motor_driver/share/dm_motor_driver/launch
+[0.543s] creating /home/phj/Desktop/gimbal_ws/install/dm_motor_driver/share/dm_motor_driver/config
+[0.543s] running install_egg_info
+[0.545s] Copying ../../build/dm_motor_driver/dm_motor_driver.egg-info to /home/phj/Desktop/gimbal_ws/install/dm_motor_driver/lib/python3.10/site-packages/dm_motor_driver-0.0.0-py3.10.egg-info
+[0.545s] running install_scripts
+[0.573s] Installing dm_motor_node script to /home/phj/Desktop/gimbal_ws/install/dm_motor_driver/lib/dm_motor_driver
+[0.573s] writing list of installed files to '/home/phj/Desktop/gimbal_ws/build/dm_motor_driver/install.log'
+[0.596s] Invoked command in '/home/phj/Desktop/gimbal_ws/src/dm_motor_driver' returned '0': PYTHONPATH=/home/phj/Desktop/gimbal_ws/build/dm_motor_driver/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/phj/Desktop/gimbal_ws/install/dm_motor_driver/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/dm_motor_driver build --build-base /home/phj/Desktop/gimbal_ws/build/dm_motor_driver/build install --record /home/phj/Desktop/gimbal_ws/build/dm_motor_driver/install.log --single-version-externally-managed install_data

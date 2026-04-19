@@ -1,0 +1,11 @@
+/home/phj/Desktop/gimbal_ws/build/galaxy_camera_ros2/CMakeFiles/uninstall.dir
+/home/phj/Desktop/gimbal_ws/build/galaxy_camera_ros2/CMakeFiles/galaxy_camera_ros2_uninstall.dir
+/home/phj/Desktop/gimbal_ws/build/galaxy_camera_ros2/CMakeFiles/galaxy_camera_component.dir
+/home/phj/Desktop/gimbal_ws/build/galaxy_camera_ros2/CMakeFiles/galaxy_camera_node.dir
+/home/phj/Desktop/gimbal_ws/build/galaxy_camera_ros2/CMakeFiles/test.dir
+/home/phj/Desktop/gimbal_ws/build/galaxy_camera_ros2/CMakeFiles/edit_cache.dir
+/home/phj/Desktop/gimbal_ws/build/galaxy_camera_ros2/CMakeFiles/rebuild_cache.dir
+/home/phj/Desktop/gimbal_ws/build/galaxy_camera_ros2/CMakeFiles/list_install_components.dir
+/home/phj/Desktop/gimbal_ws/build/galaxy_camera_ros2/CMakeFiles/install.dir
+/home/phj/Desktop/gimbal_ws/build/galaxy_camera_ros2/CMakeFiles/install/local.dir
+/home/phj/Desktop/gimbal_ws/build/galaxy_camera_ros2/CMakeFiles/install/strip.dir

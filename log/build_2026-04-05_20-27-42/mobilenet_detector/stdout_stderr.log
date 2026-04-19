@@ -1,0 +1,8 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/mobilenet_detector_node.dir/src/mobilenet_detector.cpp.o[0m
+[01m[K/home/phj/Desktop/gimbal_ws/src/mobilenet_detector/src/mobilenet_detector.cpp:5:10:[m[K [01;31m[Kfatal error: [m[Ksensor_msgs/image_encodings.h: 没有那个文件或目录
+    5 | #include [01;31m[K<sensor_msgs/image_encodings.h>[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/mobilenet_detector_node.dir/build.make:79：CMakeFiles/mobilenet_detector_node.dir/src/mobilenet_detector.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:153：CMakeFiles/mobilenet_detector_node.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

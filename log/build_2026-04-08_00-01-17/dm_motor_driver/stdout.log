@@ -1,0 +1,20 @@
+running egg_info
+writing ../../build/dm_motor_driver/dm_motor_driver.egg-info/PKG-INFO
+writing dependency_links to ../../build/dm_motor_driver/dm_motor_driver.egg-info/dependency_links.txt
+writing entry points to ../../build/dm_motor_driver/dm_motor_driver.egg-info/entry_points.txt
+writing requirements to ../../build/dm_motor_driver/dm_motor_driver.egg-info/requires.txt
+writing top-level names to ../../build/dm_motor_driver/dm_motor_driver.egg-info/top_level.txt
+reading manifest file '../../build/dm_motor_driver/dm_motor_driver.egg-info/SOURCES.txt'
+writing manifest file '../../build/dm_motor_driver/dm_motor_driver.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+copying launch/dm_motor_launch.py -> /home/phj/Desktop/gimbal_ws/install/dm_motor_driver/share/dm_motor_driver/launch
+running install_egg_info
+removing '/home/phj/Desktop/gimbal_ws/install/dm_motor_driver/lib/python3.10/site-packages/dm_motor_driver-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/dm_motor_driver/dm_motor_driver.egg-info to /home/phj/Desktop/gimbal_ws/install/dm_motor_driver/lib/python3.10/site-packages/dm_motor_driver-0.0.0-py3.10.egg-info
+running install_scripts
+Installing dm_motor_node script to /home/phj/Desktop/gimbal_ws/install/dm_motor_driver/lib/dm_motor_driver
+writing list of installed files to '/home/phj/Desktop/gimbal_ws/build/dm_motor_driver/install.log'

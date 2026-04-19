@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/phj/Desktop/gimbal_ws/build/galaxy_camera_ros2/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,85 @@
+-- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found rclcpp_components: 16.0.18 (/opt/ros/humble/share/rclcpp_components/cmake)
+-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Found image_transport: 3.1.12 (/opt/ros/humble/share/image_transport/cmake)
+-- Found camera_info_manager: 3.1.12 (/opt/ros/humble/share/camera_info_manager/cmake)
+-- Configuring done (0.4s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/phj/Desktop/gimbal_ws/build/galaxy_camera_ros2
+[ 25%] [32mBuilding CXX object CMakeFiles/galaxy_camera_component.dir/src/galaxy_camera.cpp.o[0m
+[ 50%] [1m[32mLinking CXX shared library libgalaxy_camera_component.so[0m
+[ 50%] Built target galaxy_camera_component
+[ 75%] [32mBuilding CXX object CMakeFiles/galaxy_camera_node.dir/src/galaxy_camera_node.cpp.o[0m
+[100%] [1m[32mLinking CXX executable galaxy_camera_node[0m
+[100%] Built target galaxy_camera_node
+-- Install configuration: ""
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/lib/libgalaxy_camera_component.so
+-- Set non-toolchain portion of runtime path of "/home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/lib/libgalaxy_camera_component.so" to ""
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/lib/galaxy_camera_ros2/galaxy_camera_node
+-- Set non-toolchain portion of runtime path of "/home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/lib/galaxy_camera_ros2/galaxy_camera_node" to ""
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/galaxy_camera.h
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GXErrorList.h
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GXDef.h
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GxGigeRecovery
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GxGigeRecovery/GXErrorList.h
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GxGigeRecovery/GXDef.h
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GxGigeRecovery/Makefile
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GxGigeRecovery/GxIAPI.h
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GxGigeRecovery/GxIAPILegacy.h
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GxGigeRecovery/GxGigeRecovery.cpp
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GxGigeRecovery/DxImageProc.h
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GxGigeRecovery/GxPixelFormat.h
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GxIAPI.h
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GxSingleCamColor
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GxSingleCamColor/GXErrorList.h
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GxSingleCamColor/GXDef.h
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GxSingleCamColor/Makefile
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GxSingleCamColor/GxIAPI.h
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GxSingleCamColor/GxIAPILegacy.h
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GxSingleCamColor/GxSingleCamColor.cpp
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GxSingleCamColor/DxImageProc.h
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GxSingleCamColor/GxPixelFormat.h
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GxIAPILegacy.h
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/DxImageProc.h
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GxPixelFormat.h
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GxSingleCamMono
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GxSingleCamMono/GXErrorList.h
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GxSingleCamMono/GXDef.h
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GxSingleCamMono/Makefile
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GxSingleCamMono/GxSingleCamMono.cpp
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GxSingleCamMono/GxIAPI.h
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GxSingleCamMono/GxIAPILegacy.h
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GxSingleCamMono/DxImageProc.h
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/include/libgxiapi/GxSingleCamMono/GxPixelFormat.h
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/share/galaxy_camera_ros2/config
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/share/galaxy_camera_ros2/config/ost.yaml
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/share/galaxy_camera_ros2/config/camera.yaml
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/share/galaxy_camera_ros2/launch
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/share/galaxy_camera_ros2/launch/galaxy_camera.launch.py
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/share/ament_index/resource_index/package_run_dependencies/galaxy_camera_ros2
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/share/ament_index/resource_index/parent_prefix_path/galaxy_camera_ros2
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/share/galaxy_camera_ros2/environment/ament_prefix_path.sh
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/share/galaxy_camera_ros2/environment/ament_prefix_path.dsv
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/share/galaxy_camera_ros2/environment/path.sh
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/share/galaxy_camera_ros2/environment/path.dsv
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/share/galaxy_camera_ros2/local_setup.bash
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/share/galaxy_camera_ros2/local_setup.sh
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/share/galaxy_camera_ros2/local_setup.zsh
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/share/galaxy_camera_ros2/local_setup.dsv
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/share/galaxy_camera_ros2/package.dsv
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/share/ament_index/resource_index/packages/galaxy_camera_ros2
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/share/ament_index/resource_index/rclcpp_components/galaxy_camera_ros2
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/share/galaxy_camera_ros2/cmake/galaxy_camera_ros2Config.cmake
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/share/galaxy_camera_ros2/cmake/galaxy_camera_ros2Config-version.cmake
+-- Installing: /home/phj/Desktop/gimbal_ws/install/galaxy_camera_ros2/share/galaxy_camera_ros2/package.xml

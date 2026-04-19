@@ -1,0 +1,11 @@
+[100%] Built target mobilenet_detector_node
+-- Install configuration: ""
+-- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/lib/mobilenet_detector/mobilenet_detector_node
+-- Up-to-date: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector//launch
+-- Installing: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/share/mobilenet_detector//launch/.gitkeep
+[31mCMake Error at cmake_install.cmake:70 (file):
+  file INSTALL cannot find
+  "/home/phj/Desktop/gimbal_ws/src/mobilenet_detector/config": No such file
+  or directory.
+
+[0m

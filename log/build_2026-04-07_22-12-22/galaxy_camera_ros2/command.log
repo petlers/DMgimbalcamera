@@ -1,0 +1,3 @@
+Invoking command in '/home/phj/Desktop/gimbal_ws/build/galaxy_camera_ros2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/phj/Desktop/gimbal_ws/build/galaxy_camera_ros2 -- -j12 -l12
+Invoked command in '/home/phj/Desktop/gimbal_ws/build/galaxy_camera_ros2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/phj/Desktop/gimbal_ws/build/galaxy_camera_ros2 -- -j12 -l12
+Invoking command in '/home/phj/Desktop/gimbal_ws/build/galaxy_camera_ros2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/phj/Desktop/gimbal_ws/build/galaxy_camera_ros2

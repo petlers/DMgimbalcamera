@@ -1,0 +1,4 @@
+[ 25%] Built target cable_line_detector
+[ 50%] Built target cable_curve_detector
+[ 62%] [32mBuilding CXX object CMakeFiles/cable_region_detector.dir/src/cable_region_detector.cpp.o[0m
+[ 87%] Built target mobilenet_detector_node

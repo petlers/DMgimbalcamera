@@ -1,0 +1,10 @@
+[100%] Built target mobilenet_detector_node
+-- Install configuration: ""
+[31mCMake Error at cmake_install.cmake:70 (file):
+  file INSTALL cannot find
+  "/home/phj/Desktop/gimbal_ws/src/mobilenet_detector/launch": No such file
+  or directory.
+
+[0m
+-- Installing: /home/phj/Desktop/gimbal_ws/install/mobilenet_detector/lib/mobilenet_detector/mobilenet_detector_node
+-- Set non-toolchain portion of runtime path of "/home/phj/Desktop/gimbal_ws/install/mobilenet_detector/lib/mobilenet_detector/mobilenet_detector_node" to ""

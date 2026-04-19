@@ -1,0 +1,10 @@
+[0.010s] Invoking command in '/home/phj/Desktop/gimbal_ws/build/mobilenet_detector': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/phj/Desktop/gimbal_ws/build/mobilenet_detector -- -j12 -l12
+[0.034s] [ 50%] [32mBuilding CXX object CMakeFiles/mobilenet_detector_node.dir/src/mobilenet_detector.cpp.o[0m
+[0.212s] [01m[K/home/phj/Desktop/gimbal_ws/src/mobilenet_detector/src/mobilenet_detector.cpp:5:10:[m[K [01;31m[Kfatal error: [m[Ksensor_msgs/image_encodings.h: 没有那个文件或目录
+[0.212s]     5 | #include [01;31m[K<sensor_msgs/image_encodings.h>[m[K
+[0.212s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.212s] compilation terminated.
+[0.216s] gmake[2]: *** [CMakeFiles/mobilenet_detector_node.dir/build.make:79：CMakeFiles/mobilenet_detector_node.dir/src/mobilenet_detector.cpp.o] 错误 1
+[0.216s] gmake[1]: *** [CMakeFiles/Makefile2:153：CMakeFiles/mobilenet_detector_node.dir/all] 错误 2
+[0.216s] gmake: *** [Makefile:146：all] 错误 2
+[0.218s] Invoked command in '/home/phj/Desktop/gimbal_ws/build/mobilenet_detector' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/phj/Desktop/gimbal_ws/build/mobilenet_detector -- -j12 -l12

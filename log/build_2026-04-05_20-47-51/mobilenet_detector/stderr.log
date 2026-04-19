@@ -1,0 +1,7 @@
+[01m[K/home/phj/Desktop/gimbal_ws/src/mobilenet_detector/src/mobilenet_detector.cpp:223:10:[m[K [01;31m[Kfatal error: [m[Krclcpp_components/register_node_macro.hpp: 没有那个文件或目录
+  223 | #include [01;31m[K<rclcpp_components/register_node_macro.hpp>[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/mobilenet_detector_node.dir/build.make:79：CMakeFiles/mobilenet_detector_node.dir/src/mobilenet_detector.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:153：CMakeFiles/mobilenet_detector_node.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

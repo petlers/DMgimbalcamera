@@ -1,0 +1,4 @@
+[01m[K/home/phj/Desktop/gimbal_ws/src/mobilenet_detector/src/mobilenet_detector.cpp:[m[K In member function ‘[01m[Kvoid mobilenet_detector::SSDAnchorGenerator::generate_anchors()[m[K’:
+[01m[K/home/phj/Desktop/gimbal_ws/src/mobilenet_detector/src/mobilenet_detector.cpp:56:19:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kf_k[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   56 |             float [01;35m[Kf_k[m[K = static_cast<float>(config_.input_size) / f_size;
+      |                   [01;35m[K^~~[m[K
