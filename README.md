@@ -1,5 +1,3 @@
-### ==================  具体运行步骤 ======================== ###
-
 ### 一、摄像头节点
 ros2 run galaxy_camera_ros2 galaxy_camera_node
 ros2 run rqt_image_view rqt_image_view
